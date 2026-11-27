@@ -4,67 +4,546 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sakthi Digital Services</title>
+<meta name="theme-color" content="#082e63">
+<meta name="description" content="Sakthi Digital Services - Government and Private Online Application Assistance in Tamil and English.">
+<title>Sakthi Digital Services | Online Services</title>
+
 <style>
+:root {
+ --blue:#082e63;
+ --primary:#0866c6;
+ --light:#edf5ff;
+ --white:#ffffff;
+ --dark:#172b4d;
+ --green:#159447;
+ --gray:#64748b;
+}
 *{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#f4f7fc;color:#172554}
-header{background:#073b78;color:white;padding:25px 15px;text-align:center}
+html{scroll-behavior:smooth}
+body{
+ margin:0;
+ font-family:Arial,"Noto Sans Tamil",sans-serif;
+ background:#f5f8fd;
+ color:var(--dark);
+}
+a{text-decoration:none;color:inherit}
+button,input,select,textarea{font:inherit}
+button{cursor:pointer}
+header{
+ background:var(--blue);
+ color:white;
+ padding:20px 15px;
+ text-align:center;
+}
 header h1{margin:0;font-size:25px}
-header p{margin-bottom:0}
-nav{background:#092d59;padding:14px;text-align:center}
-nav a{color:white;text-decoration:none;margin:8px;font-size:14px}
-.hero{text-align:center;padding:45px 15px;background:#e1efff}
-.hero h2{font-size:27px}
-.btn{display:inline-block;background:#0874d1;color:white;padding:12px 20px;border-radius:7px;text-decoration:none;margin:8px}
-section{padding:25px 15px}
-h2{text-align:center}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:14px}
-.card{background:white;padding:20px 12px;border-radius:12px;text-align:center;box-shadow:0 2px 9px #dce4ef}
-.card h3{font-size:17px}
-.card p{font-size:14px;color:#475569}
-footer{background:#092d59;color:white;text-align:center;padding:22px}
+header p{margin:8px 0 0;font-size:14px}
+nav{
+ background:#06234d;
+ display:flex;
+ justify-content:center;
+ flex-wrap:wrap;
+ gap:5px;
+ padding:12px;
+ position:sticky;
+ top:0;
+ z-index:10;
+}
+nav a,nav button{
+ color:white;
+ background:transparent;
+ border:0;
+ padding:9px 10px;
+ font-size:13px;
+}
+nav a:hover,nav button:hover{background:#174d87}
+.hero{
+ padding:55px 15px;
+ text-align:center;
+ background:linear-gradient(130deg,#dcecff,#ffffff);
+}
+.hero h2{font-size:30px;color:var(--blue)}
+.hero p{line-height:1.8;color:#475569}
+.btn{
+ display:inline-block;
+ background:var(--primary);
+ color:white;
+ border:0;
+ padding:13px 20px;
+ border-radius:8px;
+ margin:6px 3px;
+}
+.btn-green{background:var(--green)}
+.btn-dark{background:var(--blue)}
+.container{max-width:1100px;margin:auto;padding:20px 15px}
+.section-title{text-align:center;color:var(--blue);margin-bottom:25px}
+.section-title p{color:var(--gray);font-weight:normal}
+.grid{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+ gap:15px;
+}
+.card{
+ background:white;
+ padding:20px;
+ border-radius:13px;
+ box-shadow:0 3px 14px rgba(0,0,0,.06);
+}
+.card h3{color:var(--blue);margin-top:5px}
+.card p{color:var(--gray);font-size:14px;line-height:1.6}
+.emoji{font-size:30px}
+.service-btn{
+ border:1px solid #dce7f5;
+ background:#f5f9ff;
+ color:var(--blue);
+ padding:9px 12px;
+ border-radius:7px;
+ margin-top:8px;
+}
+.form-box{
+ max-width:650px;
+ margin:auto;
+ background:white;
+ padding:22px;
+ border-radius:13px;
+ box-shadow:0 3px 15px rgba(0,0,0,.07);
+}
+label{display:block;font-weight:bold;margin:13px 0 6px}
+input,select,textarea{
+ width:100%;
+ padding:12px;
+ border:1px solid #cbd5e1;
+ border-radius:7px;
+ background:white;
+}
+textarea{min-height:90px;resize:vertical}
+.note{
+ background:#fff7df;
+ padding:13px;
+ border-radius:8px;
+ font-size:13px;
+ line-height:1.7;
+}
+.price{font-size:22px;font-weight:bold;color:var(--green)}
+footer{
+ background:var(--blue);
+ color:white;
+ text-align:center;
+ padding:30px 15px;
+ margin-top:30px;
+}
+footer p{font-size:13px;line-height:1.8}
+.float-whatsapp{
+ position:fixed;
+ bottom:18px;
+ right:15px;
+ background:#159447;
+ color:white;
+ padding:14px 18px;
+ border-radius:40px;
+ z-index:20;
+ box-shadow:0 3px 12px #999;
+ font-weight:bold;
+}
+.language-switch{
+ background:white;
+ color:var(--blue);
+ border:0;
+ padding:8px 13px;
+ border-radius:6px;
+}
+.hidden{display:none}
+.faq-item{border-bottom:1px solid #ddd;padding:12px 0}
+.faq-item summary{cursor:pointer;font-weight:bold}
+.small{font-size:12px;color:var(--gray)}
+@media(max-width:600px){
+ header h1{font-size:21px}
+ .hero h2{font-size:24px}
+ nav{justify-content:flex-start}
+ nav a,nav button{font-size:12px;padding:8px}
+ .container{padding:18px 12px}
+}
 </style>
 </head>
+
 <body>
+
 <header>
-<h1>SAKTHI DIGITAL SERVICES</h1>
-<p>Government & Private Online Application Services</p>
-<p>தமிழ் | English</p>
+ <h1>SAKTHI DIGITAL SERVICES</h1>
+ <p>Government & Private Online Application Services</p>
+ <p>தமிழ் | English</p>
+ <button class="language-switch" onclick="toggleLanguage()">
+  தமிழ் / English
+ </button>
 </header>
+
 <nav>
-<a href="#home">Home</a>
-<a href="#services">Services</a>
-<a href="#contact">Contact</a>
+ <a href="#home">Home</a>
+ <a href="#services">Services</a>
+ <a href="#apply">Apply Now</a>
+ <a href="#status">Status</a>
+ <a href="#prices">Charges</a>
+ <a href="#contact">Contact</a>
 </nav>
-<div class="hero" id="home">
-<h2>Welcome to Sakthi Digital Services</h2>
-<p>உங்கள் ஆன்லைன் விண்ணப்பங்களுக்கு எளிய உதவி!</p>
-<a class="btn" href="#services">Our Services</a>
-<a class="btn" href="https://wa.me/" >WhatsApp</a>
-</div>
-<section id="services">
-<h2>Our Services</h2>
-<div class="grid">
-<div class="card"><h3>🏛️ Government</h3><p>Certificate Application Assistance</p></div>
-<div class="card"><h3>🎓 Education</h3><p>Scholarship & College Applications</p></div>
-<div class="card"><h3>💼 Jobs</h3><p>Job Application & Resume</p></div>
-<div class="card"><h3>🪪 PAN Card</h3><p>PAN Application Assistance</p></div>
-<div class="card"><h3>📘 Passport</h3><p>Passport Application Assistance</p></div>
-<div class="card"><h3>📄 PDF Services</h3><p>PDF Editing & Document Help</p></div>
-</div>
+
+<section class="hero" id="home">
+ <h2 data-ta="உங்கள் டிஜிட்டல் சேவை மையம்"
+ data-en="Your Digital Service Centre">
+ உங்கள் டிஜிட்டல் சேவை மையம்
+ </h2>
+ <p>
+ Government Applications | Private Services<br>
+ Education | Jobs | Document Services
+ </p>
+ <a href="#apply" class="btn">Apply Online</a>
+ <a href="#services" class="btn btn-dark">View Services</a>
+ <a href="https://wa.me/919360411193" class="btn btn-green">
+ WhatsApp
+ </a>
 </section>
-<section id="contact">
-<h2>Contact Us</h2>
-<div class="card">
-<p>SAKTHI DIGITAL SERVICES</p>
-<p>Location: Mugaiyur, Cuddalore District</p>
-<p>Online Application Assistance</p>
-<p>Contact: Add your WhatsApp number</p>
-</div>
+
+<section class="container" id="services">
+ <div class="section-title">
+  <h2>Our Online Services</h2>
+  <p>அனைத்து முக்கிய ஆன்லைன் சேவைகளுக்கும் விண்ணப்ப உதவி</p>
+ </div>
+
+ <div class="grid">
+
+  <div class="card">
+   <div class="emoji">🏛️</div>
+   <h3>Government Services</h3>
+   <p>Income Certificate</p>
+   <p>Community Certificate</p>
+   <p>Nativity Certificate</p>
+   <p>First Graduate Certificate</p>
+   <p>Patta Application Assistance</p>
+   <button class="service-btn" onclick="choose('Government Services')">Apply Now</button>
+  </div>
+
+  <div class="card">
+   <div class="emoji">🪪</div>
+   <h3>Identity Services</h3>
+   <p>PAN Card Application Assistance</p>
+   <p>Passport Application Assistance</p>
+   <p>Voter Services Guidance</p>
+   <p>Ration Card Services Guidance</p>
+   <button class="service-btn" onclick="choose('Identity Services')">Apply Now</button>
+  </div>
+
+  <div class="card">
+   <div class="emoji">🎓</div>
+   <h3>Education Services</h3>
+   <p>Scholarship Application</p>
+   <p>College Admission</p>
+   <p>Exam Registration</p>
+   <p>Hall Ticket Assistance</p>
+   <button class="service-btn" onclick="choose('Education Services')">Apply Now</button>
+  </div>
+
+  <div class="card">
+   <div class="emoji">💼</div>
+   <h3>Job Services</h3>
+   <p>Government Job Applications</p>
+   <p>Private Job Applications</p>
+   <p>Employment Registration</p>
+   <p>Resume Preparation</p>
+   <button class="service-btn" onclick="choose('Job Services')">Apply Now</button>
+  </div>
+
+  <div class="card">
+   <div class="emoji">📄</div>
+   <h3>Document Services</h3>
+   <p>PDF Editing</p>
+   <p>PDF Merge</p>
+   <p>Photo Resize</p>
+   <p>Tamil & English Typing</p>
+   <button class="service-btn" onclick="choose('Document Services')">Apply Now</button>
+  </div>
+
+  <div class="card">
+   <div class="emoji">🏦</div>
+   <h3>Private Services</h3>
+   <p>Bank Application Assistance</p>
+   <p>Insurance Application Assistance</p>
+   <p>Bill Payment Guidance</p>
+   <p>Online Registration Assistance</p>
+   <button class="service-btn" onclick="choose('Private Services')">Apply Now</button>
+  </div>
+
+ </div>
 </section>
+
+<section class="container" id="apply">
+ <div class="section-title">
+  <h2>Apply Online</h2>
+  <p>விண்ணப்ப உதவிக்கு உங்கள் விவரங்களை உள்ளிடுங்கள்</p>
+ </div>
+
+ <div class="form-box">
+  <form id="applyForm">
+
+   <label>Customer Name / பெயர்</label>
+   <input id="customer" required placeholder="Enter your name">
+
+   <label>Mobile Number / மொபைல் எண்</label>
+   <input id="mobile" type="tel" pattern="[0-9]{10}" required placeholder="10 digit mobile number">
+
+   <label>Select Service / சேவை தேர்வு</label>
+   <select id="service" required>
+    <option value="">Select Service</option>
+    <option>Government Services</option>
+    <option>Identity Services</option>
+    <option>Education Services</option>
+    <option>Job Services</option>
+    <option>Document Services</option>
+    <option>Private Services</option>
+   </select>
+
+   <label>District / மாவட்டம்</label>
+   <input id="district" value="Cuddalore">
+
+   <label>Place / ஊர்</label>
+   <input id="place" value="Mugaiyur">
+
+   <label>Application Details / கூடுதல் விவரம்</label>
+   <textarea id="details" placeholder="What service do you need?"></textarea>
+
+   <div class="note">
+    உங்கள் தகவல்கள் WhatsApp மூலம் எங்கள் சேவை எண்ணிற்கு அனுப்பப்படும்.
+    Aadhaar OTP, Bank PIN, Password போன்ற ரகசிய தகவல்களை அனுப்ப வேண்டாம்.
+   </div>
+
+   <button class="btn btn-green" type="submit">
+    Submit via WhatsApp
+   </button>
+
+  </form>
+ </div>
+</section>
+
+<section class="container" id="status">
+ <div class="section-title">
+  <h2>Application Status Enquiry</h2>
+  <p>உங்கள் விண்ணப்பத்தின் நிலையை விசாரிக்கவும்</p>
+ </div>
+
+ <div class="form-box">
+  <form id="statusForm">
+   <label>Application Reference Number</label>
+   <input id="reference" required placeholder="Enter application number">
+
+   <label>Mobile Number</label>
+   <input id="statusMobile" type="tel" pattern="[0-9]{10}" required placeholder="Your mobile number">
+
+   <button class="btn" type="submit">
+    Check Status via WhatsApp
+   </button>
+  </form>
+  <p class="small">
+   குறிப்பு: இது WhatsApp விசாரணை வசதி மட்டுமே.
+   உண்மையான Status Tracking இணைக்கப்படவில்லை.
+  </p>
+ </div>
+</section>
+
+<section class="container" id="prices">
+ <div class="section-title">
+  <h2>Service Charges</h2>
+  <p>எங்கள் சேவைகளுக்கான மாதிரி உதவிக் கட்டணம்</p>
+ </div>
+
+ <div class="grid">
+  <div class="card">
+   <h3>Online Form Filling</h3>
+   <div class="price">₹50–₹100</div>
+  </div>
+  <div class="card">
+   <h3>Resume Creation</h3>
+   <div class="price">₹100–₹200</div>
+  </div>
+  <div class="card">
+   <h3>PDF Editing</h3>
+   <div class="price">₹30–₹80</div>
+  </div>
+  <div class="card">
+   <h3>Job Application Help</h3>
+   <div class="price">₹50–₹100</div>
+  </div>
+  <div class="card">
+   <h3>Scholarship Help</h3>
+   <div class="price">₹50–₹100</div>
+  </div>
+  <div class="card">
+   <h3>Document Preparation</h3>
+   <div class="price">₹30–₹100</div>
+  </div>
+ </div>
+
+ <p class="small">
+ Government portal fees and service assistance charges are separate.
+ Actual charges may vary.
+ </p>
+</section>
+
+<section class="container" id="about">
+ <div class="section-title">
+  <h2>About Us</h2>
+ </div>
+ <div class="card">
+  <h3>SAKTHI DIGITAL SERVICES</h3>
+  <p>
+   We provide online application assistance,
+   educational application support, job application
+   guidance and document preparation services.
+  </p>
+  <p>
+   எளிமையான டிஜிட்டல் சேவைகளை மக்களுக்கு வழங்குவதே
+   எங்கள் நோக்கம்.
+  </p>
+  <p><b>Location:</b> Mugaiyur, Cuddalore District, Tamil Nadu</p>
+ </div>
+</section>
+
+<section class="container" id="faq">
+ <div class="section-title">
+  <h2>Frequently Asked Questions</h2>
+ </div>
+
+ <div class="card">
+  <details class="faq-item">
+   <summary>How can I apply?</summary>
+   <p>Use the Apply Online form and contact us through WhatsApp.</p>
+  </details>
+
+  <details class="faq-item">
+   <summary>Can I apply for government schemes?</summary>
+   <p>We provide guidance and assistance through official government portals, subject to their rules and authorization requirements.</p>
+  </details>
+
+  <details class="faq-item">
+   <summary>How can I check application status?</summary>
+   <p>Send your application reference number through WhatsApp for an enquiry.</p>
+  </details>
+
+  <details class="faq-item">
+   <summary>Are government fees included?</summary>
+   <p>No. Government portal charges are separate from our assistance charges.</p>
+  </details>
+ </div>
+</section>
+
+<section class="container" id="contact">
+ <div class="section-title">
+  <h2>Contact Us</h2>
+ </div>
+
+ <div class="form-box">
+  <h3>SAKTHI DIGITAL SERVICES</h3>
+  <p>📍 Mugaiyur, Cuddalore District</p>
+  <p>📱 +91 93604 11193</p>
+  <p>🌐 Online Application Assistance</p>
+
+  <a class="btn btn-green"
+   href="https://wa.me/919360411193?text=Vanakkam%20Sakthi%20Digital%20Services">
+   Chat on WhatsApp
+  </a>
+  <a class="btn btn-dark"
+   href="https://www.google.com/maps/search/?api=1&query=Mugaiyur+Cuddalore">
+   View Location
+  </a>
+ </div>
+</section>
+
+<section class="container" id="privacy">
+ <div class="card">
+  <h3>Privacy Policy</h3>
+  <p>
+   Customer details are used only to respond to service enquiries.
+   Do not submit OTP, passwords, banking PINs or unnecessary sensitive documents.
+   Confirm consent before sharing any personal information.
+  </p>
+  <p>
+   This website currently does not store application data or uploaded documents.
+  </p>
+ </div>
+</section>
+
 <footer>
-<p>© 2026 Sakthi Digital Services</p>
-<p>All Rights Reserved</p>
+ <h3>SAKTHI DIGITAL SERVICES</h3>
+ <p>Government & Private Online Services</p>
+ <p>Mugaiyur, Cuddalore District, Tamil Nadu</p>
+ <p>Contact: +91 93604 11193</p>
+ <p>© 2026 Sakthi Digital Services. All Rights Reserved.</p>
 </footer>
+
+<a class="float-whatsapp"
+ href="https://wa.me/919360411193?text=Vanakkam">
+ WhatsApp
+</a>
+
+<script>
+const WA_NUMBER = "919360411193";
+
+function sendWhatsApp(message){
+ const url = "https://wa.me/" + WA_NUMBER +
+ "?text=" + encodeURIComponent(message);
+ window.open(url,"_blank");
+}
+
+function choose(service){
+ document.getElementById("service").value = service;
+ document.getElementById("apply").scrollIntoView({
+  behavior:"smooth"
+ });
+}
+
+document.getElementById("applyForm")
+.addEventListener("submit",function(e){
+ e.preventDefault();
+
+ const name = document.getElementById("customer").value.trim();
+ const mobile = document.getElementById("mobile").value.trim();
+ const service = document.getElementById("service").value;
+ const district = document.getElementById("district").value;
+ const place = document.getElementById("place").value;
+ const details = document.getElementById("details").value;
+
+ const message =
+ "SAKTHI DIGITAL SERVICES - NEW ENQUIRY\n\n" +
+ "Name: " + name + "\n" +
+ "Mobile: " + mobile + "\n" +
+ "Service: " + service + "\n" +
+ "District: " + district + "\n" +
+ "Place: " + place + "\n" +
+ "Details: " + details;
+
+ sendWhatsApp(message);
+});
+
+document.getElementById("statusForm")
+.addEventListener("submit",function(e){
+ e.preventDefault();
+
+ const ref = document.getElementById("reference").value.trim();
+ const mobile = document.getElementById("statusMobile").value.trim();
+
+ sendWhatsApp(
+  "APPLICATION STATUS ENQUIRY\n" +
+  "Reference Number: " + ref + "\n" +
+  "Mobile: " + mobile
+ );
+});
+
+let english = false;
+
+function toggleLanguage(){
+ english = !english;
+ document.querySelectorAll("[data-ta]").forEach(el=>{
+  el.textContent = english ?
+   el.dataset.en : el.dataset.ta;
+ });
+}
+</script>
+
 </body>
 </html>
